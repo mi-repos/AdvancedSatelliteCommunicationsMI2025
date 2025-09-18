@@ -1,0 +1,80 @@
+/* Tablet and smaller desktop */
+@media (max-width: 1024px) {
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+    
+    .header {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+    
+    .stats-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* Mobile devices */
+@media (max-width: 768px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    .header h1 {
+        font-size: 22px;
+    }
+    
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .transmission-stats {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .coordinates {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+    
+    .button-group {
+        flex-direction: column;
+    }
+    
+    .orbit-container {
+        height: 200px;
+    }
+    
+    .earth {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .orbit {
+        width: 160px;
+        height: 160px;
+    }
+}
+
+/* Small mobile devices */
+@media (max-width: 480px) {
+    .card {
+        padding: 15px;
+    }
+    
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .header h1 {
+        font-size: 20px;
+    }
+    
+    .status-bar {
+        flex-direction: column;
+        gap: 10px;
+    }
+}

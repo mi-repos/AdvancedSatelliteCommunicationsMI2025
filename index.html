@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Satellite Communication System</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h3>Advanced Satellite Communication Control</h3>
+            <div class="status-bar">
+                <span class="status online">Online</span>
+                <span class="date-time" id="datetime">Loading...</span>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <section class="dashboard">
+                <div class="card main-stats">
+                    <h2>System Overview</h2>
+                    <div class="stats-grid">
+                        <div class="stat">
+                            <span class="value" id="signal-strength">87%</span>
+                            <span class="label">Signal Strength</span>
+                        </div>
+                        <div class="stat">
+                            <span class="value" id="data-rate">245 Mbps</span>
+                            <span class="label">Data Rate</span>
+                        </div>
+                        <div class="stat">
+                            <span class="value" id="uptime">12d 14h</span>
+                            <span class="label">Uptime</span>
+                        </div>
+                        <div class="stat">
+                            <span class="value" id="temperature">42°C</span>
+                            <span class="label">Temperature</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card visualization">
+                    <h2>Satellite Position</h2>
+                    <div class="orbit-container">
+                        <div class="earth"></div>
+                        <div class="satellite" id="satellite"></div>
+                        <div class="orbit"></div>
+                    </div>
+                    <div class="coordinates">
+                        <div>Latitude: <span id="sat-lat">0°</span></div>
+                        <div>Longitude: <span id="sat-lon">0°</span></div>
+                        <div>Altitude: <span id="sat-alt">35786 km</span></div>
+                    </div>
+                </div>
+
+                <div class="card controls">
+                    <h2>System Controls</h2>
+                    <div class="control-group">
+                        <label for="frequency">Frequency Adjustment (MHz)</label>
+                        <input type="range" id="frequency" min="1000" max="5000" value="3600">
+                        <span class="value-display" id="frequency-value">3600 MHz</span>
+                    </div>
+                    <div class="control-group">
+                        <label for="power">Power Level (%)</label>
+                        <input type="range" id="power" min="0" max="100" value="85">
+                        <span class="value-display" id="power-value">85%</span>
+                    </div>
+                    <div class="button-group">
+                        <button class="btn primary" id="btn-optimize">Optimize Connection</button>
+                        <button class="btn secondary" id="btn-diagnostics">Run Diagnostics</button>
+                        <button class="btn warning" id="btn-emergency">Emergency Shutdown</button>
+                    </div>
+                </div>
+
+                <div class="card data-transmission">
+                    <h2>Data Transmission</h2>
+                    <div class="transmission-stats">
+                        <div class="transmission-meter">
+                            <div class="meter-label">Upload</div>
+                            <div class="meter-bar">
+                                <div class="meter-fill upload-fill"></div>
+                            </div>
+                            <div class="meter-value" id="upload-value">120 Mbps</div>
+                        </div>
+                        <div class="transmission-meter">
+                            <div class="meter-label">Download</div>
+                            <div class="meter-bar">
+                                <div class="meter-fill download-fill"></div>
+                            </div>
+                            <div class="meter-value" id="download-value">245 Mbps</div>
+                        </div>
+                    </div>
+                    <div class="connection-status">
+                        <h3>Connection Log</h3>
+                        <div class="log-container" id="connection-log">
+                            <div class="log-entry">System initialized at <span class="log-time">10:23:45</span></div>
+                            <div class="log-entry">Satellite acquisition in progress...</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>Advanced Satellite Communication System | Ground Station: Alpha-7 | &copy; 2025 By Mohammed Issa </p>
+        </footer>
+    </div>
+
+    <script src="js/satellite.js"></script>
+    <script src="js/visualization.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
